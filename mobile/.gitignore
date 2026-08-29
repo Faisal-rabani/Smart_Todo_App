@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+
+# Web & Metro Builds
+dist/
+.expo/
+.metro/
+
+# Android Native Builds
+android/app/build/
+android/.gradle/
+android/build/
+android/app/.cxx/
+local.properties
+*.apk
+*.aab
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

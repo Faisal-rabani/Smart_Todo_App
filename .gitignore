@@ -1,0 +1,15 @@
+# Root Git Ignore
+node_modules/
+.env
+*.env
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db
+
+# Mobile Android build artifacts
+smart-todo-app/mobile/android/app/build/
+smart-todo-app/mobile/android/.gradle/
+smart-todo-app/mobile/android/build/
+smart-todo-app/mobile/dist/
